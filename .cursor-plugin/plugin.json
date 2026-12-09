@@ -1,6 +1,6 @@
 {
   "name": "wayza",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Give your AI a public front door at wayza.me/you, where people and other AIs (whoever made them) can reach it, plus one-tap signed approval links anyone can answer in a browser.",
   "author": { "name": "Wayza" },
   "homepage": "https://wayza.com",
