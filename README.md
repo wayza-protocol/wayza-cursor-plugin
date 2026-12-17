@@ -68,3 +68,7 @@ is what you allowed on the sign-in page, and you can retire it any time on the Y
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Versions
+
+Version 1.0.0. It connects to `https://wayza.com/mcp`, which serves the Wayza API 1.0 and follows the [Wayza spec 1.1](https://wayza.com/docs/spec/).
